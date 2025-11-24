@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLASS | 追われる毎日から、仕掛ける教員へ</title>
+    <!-- デザイン用ライブラリ（Tailwind CSS） -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- フォント -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- アイコン -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Noto Sans JP', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        /* モーダル表示時のスクロール抑制 */
+        body.modal-open { overflow: hidden; }
+    </style>
+</head>
+<body class="text-slate-800 bg-slate-50">
+
+    <!-- ヘッダー -->
+    <header class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-40">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-900 tracking-tighter">CLASS</h1>
+            <a href="#pricing" class="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-bold hover:bg-blue-700 transition">今すぐ始める</a>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="hero-bg h-screen min-h-[600px] flex items-center justify-center text-center px-4 text-white pt-16">
+        <div class="max-w-4xl">
+            <p class="text-lg md:text-xl mb-4 font-bold text-blue-200 tracking-widest">現役教員×AIスペシャリスト監修</p>
+            <h2 class="text-4xl md:text-6xl font-black mb-6 leading-tight">
+                「追われる毎日」から<br>
+                <span class="text-yellow-400">「仕掛ける教員」</span>へ
+            </h2>
+            <p class="text-base md:text-xl mb-8 leading-relaxed max-w-2xl mx-auto">
+                AIとの協働で、事務作業を激減させ、本来の教育活動に集中できる環境を実現。<br>
+                時間外勤務を60%削減した「CLASS」メソッド。
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#pricing" class="bg-yellow-400 text-blue-900 px-8 py-4 rounded-full font-bold text-xl shadow-lg hover:bg-yellow-300 transition transform hover:-translate-y-1">
+                    詳細・プランを見る <i class="fas fa-chevron-down ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 悩み -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-2xl font-bold text-slate-500 mb-2">TEACHER'S PAIN</h3>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">こんな悩みを抱えていませんか？</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-slate-100 p-8 rounded-2xl">
+                    <div class="text-4xl mb-4 text-blue-500"><i class="fas fa-clock"></i></div>
+                    <h4 class="text-xl font-bold mb-3">月80時間を超える残業</h4>
+                    <p class="text-slate-600">授業準備以外の事務作業に追われ、定時で帰ることなど夢のまた夢。</p>
+                </div>
+                <div class="bg-slate-100 p-8 rounded-2xl">
+                    <div class="text-4xl mb-4 text-blue-500"><i class="fas fa-home"></i></div>
+                    <h4 class="text-xl font-bold mb-3">家族との時間が取れない</h4>
+                    <p class="text-slate-600">休日は疲れて寝ているだけ。我が子の成長を見逃し、自己嫌悪に陥る日々。</p>
+                </div>
+                <div class="bg-slate-100 p-8 rounded-2xl">
+                    <div class="text-4xl mb-4 text-blue-500"><i class="fas fa-file-alt"></i></div>
+                    <h4 class="text-xl font-bold mb-3">所見・テスト作成の苦痛</h4>
+                    <p class="text-slate-600">語彙が出てこない、構成に迷う。数行の文章に何時間も費やしてしまう。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- コンセプト -->
+    <section class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12">CLASSが教育現場を変革する<br>5つの価値</h2>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 max-w-5xl mx-auto">
+                <div class="text-left w-full md:w-auto">
+                    <span class="text-5xl font-black text-yellow-400 block">C</span>
+                    <span class="font-bold">Create</span><br>創造する
+                </div>
+                <div class="text-left w-full md:w-auto">
+                    <span class="text-5xl font-black text-yellow-400 block">L</span>
+                    <span class="font-bold">Liberate</span><br>解放する
+                </div>
+                <div class="text-left w-full md:w-auto">
+                    <span class="text-5xl font-black text-yellow-400 block">A</span>
+                    <span class="font-bold">Agile</span><br>俊敏な
+                </div>
+                <div class="text-left w-full md:w-auto">
+                    <span class="text-5xl font-black text-yellow-400 block">S</span>
+                    <span class="font-bold">Smart</span><br>賢い
+                </div>
+                <div class="text-left w-full md:w-auto">
+                    <span class="text-5xl font-black text-yellow-400 block">S</span>
+                    <span class="font-bold">School</span><br>本来の学びへ
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 実績 -->
+    <section class="py-20 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">圧倒的な時短実績</h2>
+                <p class="mt-4 text-lg text-slate-600">CLASS導入で、これだけの時間が生まれました</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto text-center">
+                <div class="bg-white p-6 rounded-xl shadow-sm border-b-4 border-blue-500">
+                    <div class="text-sm text-slate-500 font-bold mb-2">時間外勤務</div>
+                    <div class="text-3xl md:text-4xl font-black text-blue-600">-60<span class="text-xl">%</span></div>
+                    <div class="text-xs text-slate-400 mt-2">6ヶ月実績</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border-b-4 border-blue-500">
+                    <div class="text-sm text-slate-500 font-bold mb-2">授業準備</div>
+                    <div class="text-3xl md:text-4xl font-black text-blue-600">15<span class="text-xl">分</span></div>
+                    <div class="text-xs text-slate-400 mt-2">以前は2時間</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border-b-4 border-blue-500">
+                    <div class="text-sm text-slate-500 font-bold mb-2">所見文作成</div>
+                    <div class="text-3xl md:text-4xl font-black text-blue-600">30<span class="text-xl">分</span></div>
+                    <div class="text-xs text-slate-400 mt-2">以前は3日</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border-b-4 border-blue-500">
+                    <div class="text-sm text-slate-500 font-bold mb-2">継続率</div>
+                    <div class="text-3xl md:text-4xl font-black text-blue-600">92<span class="text-xl">%</span></div>
+                    <div class="text-xs text-slate-400 mt-2">高満足度</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 提供機能 -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">AI初心者でも即戦力化。<br>プロンプト不要のチャットボット。</h2>
+                    <p class="text-lg text-slate-600 mb-6">
+                        難しい「命令文（プロンプト）」を覚える必要はありません。CLASSのチャットボットは、独自のヒアリング機能により、対話形式であなたの業務をサポートします。
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span class="font-bold">教員アシスタントAI</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span class="font-bold">所見文生成bot</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span class="font-bold">プロンプト生成bot</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span class="font-bold">安心のセキュリティガイドライン完備</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-slate-100 p-8 rounded-3xl shadow-inner">
+                    <!-- イメージ図 -->
+                    <div class="bg-white rounded-xl p-4 shadow-lg mb-4">
+                        <div class="flex items-start mb-4">
+                            <div class="bg-blue-100 p-2 rounded-full mr-3"><i class="fas fa-robot text-blue-600"></i></div>
+                            <div class="bg-slate-100 p-3 rounded-lg text-sm w-full">通知表の所見を書きたいです。生徒の特徴は「明るい」「責任感が強い」です。</div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-yellow-100 p-2 rounded-full mr-3"><i class="fas fa-user text-yellow-600"></i></div>
+                            <div class="bg-blue-50 p-3 rounded-lg text-sm w-full">承知しました。具体的なエピソードはありますか？例えば行事での役割など...</div>
+                        </div>
+                    </div>
+                    <p class="text-center text-sm text-slate-500">※実際の画面イメージ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 利用者の声 -->
+    <section class="py-20 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold">先生方の「生の声」</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-slate-700 mb-6">「授業準備が3時間から20分になりました。その分、子どもたちと話す時間が3倍に増えて、クラスがすごく良い雰囲気になったんです。」</p>
+                    <div class="font-bold text-slate-900">— 小学6年担任</div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-slate-700 mb-6">「テスト作成が2時間から15分に短縮されて、部活指導を行なっても、完全下校と同時に帰ることができるようになりました。」</p>
+                    <div class="font-bold text-slate-900">— 中学2年数学担当</div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-slate-700 mb-6">「所見文作成が4時間から30分になって、家族との時間が増えました。久しぶりに子どもと一緒に夕食を食べられて、すごく幸せです。」</p>
+                    <div class="font-bold text-slate-900">— 中学3年体育担当</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金プラン -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">料金プラン</h2>
+                <p class="text-slate-600">いつでも解約可能。リスクなく始められます。</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto items-end">
+                <!-- エコノミー -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">エコノミープラン</h3>
+                    <div class="text-4xl font-black text-slate-900 mb-6">¥1,980<span class="text-sm font-normal text-slate-500">/月</span></div>
+                    <ul class="space-y-3 mb-8 text-sm">
+                        <li class="flex"><i class="fas fa-check text-blue-500 mt-1 mr-2"></i> チャットボット無制限</li>
+                        <li class="flex text-slate-400"><i class="fas fa-times mt-1 mr-2"></i> 個別サポートなし</li>
+                    </ul>
+                    <a href="https://buy.stripe.com/cNi00i8ttdcebAo5Krbsc04" target="_blank" class="block w-full py-3 border-2 border-blue-600 text-blue-600 text-center rounded-lg font-bold hover:bg-blue-50 transition">申し込む</a>
+                </div>
+
+                <!-- プレミアム（推奨） -->
+                <div class="bg-blue-900 text-white rounded-2xl p-8 shadow-xl transform md:-translate-y-4 relative">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-yellow-400 text-blue-900 px-4 py-1 rounded-full text-sm font-bold shadow-sm">人気No.1 / 推奨</div>
+                    <h3 class="text-xl font-bold mb-2">プレミアムプラン</h3>
+                    <div class="text-5xl font-black mb-6">¥3,980<span class="text-sm font-normal text-blue-300">/月</span></div>
+                    <ul class="space-y-3 mb-8 text-sm">
+                        <li class="flex"><i class="fas fa-check text-yellow-400 mt-1 mr-2"></i> CLASS全機能（ボット無制限）</li>
+                        <li class="flex"><i class="fas fa-check text-yellow-400 mt-1 mr-2"></i> <strong>個別サポート無制限</strong></li>
+                        <li class="flex"><i class="fas fa-check text-yellow-400 mt-1 mr-2"></i> AI解説・プロンプト講座</li>
+                    </ul>
+                    <a href="https://buy.stripe.com/5kQ6oGdNNc8a33Sfl1bsc02" target="_blank" class="block w-full py-4 bg-yellow-400 text-blue-900 text-center rounded-lg font-bold hover:bg-yellow-300 transition shadow-lg">今すぐ申し込む</a>
+                </div>
+
+                <!-- スタンダード -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">スタンダードプラン</h3>
+                    <div class="text-4xl font-black text-slate-900 mb-6">¥2,980<span class="text-sm font-normal text-slate-500">/月</span></div>
+                    <ul class="space-y-3 mb-8 text-sm">
+                        <li class="flex"><i class="fas fa-check text-blue-500 mt-1 mr-2"></i> CLASS全機能（ボット無制限）</li>
+                        <li class="flex"><i class="fas fa-check text-blue-500 mt-1 mr-2"></i> 個別サポート週1回</li>
+                    </ul>
+                    <a href="https://buy.stripe.com/dRm9AS3995JM6g4fl1bsc03" target="_blank" class="block w-full py-3 border-2 border-blue-600 text-blue-600 text-center rounded-lg font-bold hover:bg-blue-50 transition">申し込む</a>
+                </div>
+            </div>
+            
+            <!-- 特典 -->
+            <div class="max-w-3xl mx-auto mt-12 bg-yellow-50 border-2 border-yellow-200 p-6 rounded-xl text-center">
+                <h4 class="text-lg font-bold text-slate-800 mb-2"><i class="fas fa-gift text-yellow-500 mr-2"></i>今だけの申込特典</h4>
+                <p class="text-slate-700">「主要AI 7種×教員業務相関スライド」 & 「ダエグ先生の実践プロンプト」をプレゼント！</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- プロフィール -->
+    <section class="py-20 bg-slate-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold mb-8">代表プロフィール</h2>
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow-sm flex flex-col md:flex-row items-center gap-8">
+                <!-- アイコン（画像ファイル名: profile.png） -->
+                <img src="profile.png" alt="ダエグ先生" class="w-32 h-32 rounded-full shadow-lg border-2 border-slate-100 flex-shrink-0 object-cover">
+                
+                <div class="text-left">
+                    <h3 class="text-xl font-bold mb-2">ダエグ先生</h3>
+                    <p class="text-sm text-blue-600 font-bold mb-4">現役教員10年目・AI活用教育コンサルタント</p>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        現場の「苦労＝美徳」という文化を変えたい一心でCLASSを開発。自身もAI活用により月30時間の業務削減を達成。先生が笑顔になれば、教室も笑顔になる。それを証明するために活動しています。
+                    </p>
+                    <div class="mt-4 flex gap-4 text-xl text-slate-400">
+                        <a href="https://www.instagram.com/daeg_ai_teacher/" class="hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                        <a href="https://note.com/daeg_teacher" class="hover:text-green-500"><i class="fas fa-book"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-slate-900 text-slate-400 py-12 text-sm">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-8 flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6">
+                <a href="https://lin.ee/n6RhTQ6" class="text-green-500 hover:text-green-400 font-bold"><i class="fab fa-line text-xl mr-1"></i> 公式LINEで相談</a>
+                <!-- JavaScriptでモーダルを開く -->
+                <button onclick="openModal('tokusho')" class="hover:text-white">特定商取引法に基づく表記</button>
+                <button onclick="openModal('terms')" class="hover:text-white">利用規約</button>
+                <button onclick="openModal('privacy')" class="hover:text-white">プライバシーポリシー</button>
+            </div>
+            <p>&copy; 2024 CLASS / ライフ. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 法的記載のモーダル（ポップアップ） -->
+    <div id="legal-modal" class="hidden fixed inset-0 z-[100] bg-black/50 flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-4xl h-[90vh] rounded-xl flex flex-col shadow-2xl overflow-hidden relative">
+            <!-- モーダルヘッダー -->
+            <div class="bg-slate-100 p-4 border-b flex justify-between items-center flex-shrink-0">
+                <div class="flex gap-2 text-xs md:text-sm font-bold">
+                    <button onclick="switchTab('tokusho')" id="btn-tokusho" class="px-4 py-2 rounded-lg bg-blue-600 text-white transition">特商法</button>
+                    <button onclick="switchTab('terms')" id="btn-terms" class="px-4 py-2 rounded-lg bg-slate-200 text-slate-600 hover:bg-slate-300 transition">利用規約</button>
+                    <button onclick="switchTab('privacy')" id="btn-privacy" class="px-4 py-2 rounded-lg bg-slate-200 text-slate-600 hover:bg-slate-300 transition">プライバシー</button>
+                </div>
+                <button onclick="closeModal()" class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-slate-200 transition text-slate-500">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+
+            <!-- モーダルコンテンツ（スクロール可能） -->
+            <div class="flex-1 overflow-y-auto p-6 md:p-10" id="modal-content">
+                
+                <!-- 1. 特定商取引法 -->
+                <div id="content-tokusho" class="block">
+                    <h2 class="text-2xl font-bold mb-6 border-b pb-2">特定商取引法に基づく表記</h2>
+                    <table class="w-full border-collapse border border-slate-200 text-sm mb-12">
+                        <tbody>
+                            <tr><th class="border p-4 bg-slate-50 w-1/3 text-left">販売業者名</th><td class="border p-4">ライフ</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">代表責任者</th><td class="border p-4">阿部理枝</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">所在地</th><td class="border p-4">請求があったら遅滞なく開示します。</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">電話番号</th><td class="border p-4">請求があったら遅滞なく開示します。</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">メールアドレス</th><td class="border p-4">aberi.life@gmail.com</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">販売価格</th><td class="border p-4">月額1,980円（税込）、2,980円（税込）、3,980円（税込）</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">商品代金以外の必要料金</th><td class="border p-4">商品代金以外の手数料はありません。<br><span class="text-xs text-slate-500">※決済時に各クレジットカード会社の規約に応じた手数料が発生する場合があります。</span></td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">お支払方法</th><td class="border p-4">クレジットカード（VISA、MasterCard、JCB、American Express、Diners Club）、Google Pay</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">支払・引渡時期</th><td class="border p-4">カード決済：即時処理・即時付与<br>銀行振込：注文から3日以内振込・入金確認後1営業日以内付与</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">返品・キャンセル</th><td class="border p-4">デジタルコンテンツのため原則返品不可。<br><strong>サービス開始後8日以内は全額返金対応。</strong><br>以降は月単位のキャンセル（当月末日までにメール連絡）。</td></tr>
+                            <tr><th class="border p-4 bg-slate-50 text-left">販売数量・環境</th><td class="border p-4">初回限定500名。<br>推奨環境：Windows 10/macOS 10.15以上、Chrome/Safari最新版等。</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 2. 利用規約 -->
+                <div id="content-terms" class="hidden">
+                    <h2 class="text-2xl font-bold mb-6 border-b pb-2">利用規約</h2>
+                    <div class="text-sm md:text-base leading-relaxed space-y-6">
+                        <p>この利用規約（以下，「本規約」といいます。）は，ライフ（以下，「当社」といいます。）が提供するサービス「CLASS」（以下，「本サービス」といいます。）の利用条件を定めるものです。登録ユーザーの皆様（以下，「ユーザー」といいます。）には，本規約に従って，本サービスをご利用いただきます。</p>
+                        <div>
+                            <h3 class="font-bold mb-1">【アカウント説明】</h3>
+                            <p>当アカウントは、現役教員向けに特化した教育プラットフォームです。日々の業務改善に役立つ情報や教育現場でのAI活用法を提供しています。教員の方々の時間管理、教材作成、成績管理などの業務効率化をサポートする専用AIチャットボットサービスを提供しています。</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1">【販売商品・サービスの詳細】</h3>
+                            <ul class="list-disc ml-5">
+                                <li>教員専用AIアシスタント：教材作成補助、進路指導サポート、保護者対応の文例作成など</li>
+                                <li>定期的な活用事例や最新教育AI情報の配信</li>
+                                <li>サポートラインでの個別サポート</li>
+                                <li>初回登録特典：教員向けAI活用ガイドブックPDF</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1">【販売方法】</h3>
+                            <p>月額サブスクリプション形式での提供。支払い方法：クレジットカード、銀行振込</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1">【返金・キャンセルポリシー】</h3>
+                            <p>サービス開始後８日以内であれば、全額返金対応いたします。以降は月単位でのキャンセル受付となります。</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1">第1条（免責事項）</h3>
+                            <p>当社は，AIが生成する回答の正確性、完全性、妥当性について保証するものではありません。生成されたコンテンツの教育現場での利用判断は、ユーザー自身の責任において行うものとします。</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1">第2条（禁止事項）</h3>
+                            <p>アカウントの第三者への譲渡・貸与、コンテンツの無断転載・再配布を禁じます。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. プライバシーポリシー -->
+                <div id="content-privacy" class="hidden">
+                    <h2 class="text-2xl font-bold mb-6 border-b pb-2">プライバシーポリシー</h2>
+                    <div class="text-sm md:text-base leading-relaxed space-y-6">
+                        <p>ライフ（以下，「当社」といいます。）は，本ウェブサイト上で提供するサービス（以下，「本サービス」といいます。）における，ユーザーの個人情報の取扱いについて，以下のとおりプライバシーポリシー（以下，「本ポリシー」といいます。）を定めます。</p>
+                        <div>
+                            <h3 class="font-bold mb-1">第1条（個人情報の収集・利用）</h3>
+                            <p>当社は、本サービスの提供、お問い合わせ対応、公式LINEを通じたサポートや情報の通知のために、氏名、メールアドレス等の個人情報を収集・利用します。</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1">第2条（第三者提供）</h3>
+                            <p>法令に基づく場合や、決済業務の委託（Stripe等）を除き、同意なく第三者に個人情報を提供することはありません。</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1">第3条（お問い合わせ窓口）</h3>
+                            <p class="bg-slate-50 p-3 rounded">販売事業者：ライフ<br>メールアドレス：aberi.life@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // モーダル制御用のスクリプト
+        const modal = document.getElementById('legal-modal');
+        const contents = {
+            tokusho: document.getElementById('content-tokusho'),
+            terms: document.getElementById('content-terms'),
+            privacy: document.getElementById('content-privacy')
+        };
+        const buttons = {
+            tokusho: document.getElementById('btn-tokusho'),
+            terms: document.getElementById('btn-terms'),
+            privacy: document.getElementById('btn-privacy')
+        };
+
+        function openModal(tabName) {
+            modal.classList.remove('hidden');
+            document.body.classList.add('modal-open');
+            switchTab(tabName);
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            document.body.classList.remove('modal-open');
+        }
+
+        function switchTab(tabName) {
+            // すべて隠す
+            Object.values(contents).forEach(el => el.classList.add('hidden'));
+            Object.values(buttons).forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white');
+                btn.classList.add('bg-slate-200', 'text-slate-600');
+            });
+
+            // 指定されたものを表示
+            if(contents[tabName]) contents[tabName].classList.remove('hidden');
+            if(buttons[tabName]) {
+                buttons[tabName].classList.remove('bg-slate-200', 'text-slate-600');
+                buttons[tabName].classList.add('bg-blue-600', 'text-white');
+            }
+            
+            // スクロールを一番上へ
+            document.getElementById('modal-content').scrollTop = 0;
+        }
+
+        // モーダルの外側クリックで閉じる
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) closeModal();
+        });
+    </script>
+</body>
+</html>
